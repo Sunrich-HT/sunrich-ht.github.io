@@ -38,6 +38,7 @@ My research lies at the intersection of Artificial Intelligence and Biology.
 <div class="pinned">📌 Pinned: I am looking for PhD positions starting Fall 2027.</div>
 
 <ul class="news-list">
+<li><img class="new-icon" src="images/new.svg" alt="NEW">[2026/12] One first-author paper is accepted by <em>ICLR 2027</em>.</li>
 <li><img class="new-icon" src="images/new.svg" alt="NEW">[2026/12] Two first-author papers are accepted by <em>AAAI 2027</em>.</li>
 <li><img class="new-icon" src="images/new.svg" alt="NEW">[2026/09] One corresponding-author paper is accepted by <em>NeurIPS 2026</em>.</li>
 <li><img class="new-icon" src="images/new.svg" alt="NEW">[2026/07] One co-author paper is published in <em>Bioinformatics</em> (<em>ISMB 2026</em>).</li>
