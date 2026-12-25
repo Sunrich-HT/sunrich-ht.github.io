@@ -1,4 +1,4 @@
-# Haotong Sun — Personal Homepage
+# Personal Homepage
 
 Source of https://sunrich-ht.github.io/
 
